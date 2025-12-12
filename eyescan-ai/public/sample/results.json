@@ -1,0 +1,99 @@
+{
+  "status": "success",
+  "timestamp": null,
+  "summary": {
+    "total_conditions_screened": 6,
+    "high_risk_conditions": 3,
+    "overall_confidence": 0.005
+  },
+  "scores": {
+    "anemia": 0.52,
+    "jaundice": 0.529,
+    "copd": 0.454,
+    "heart_failure": 0.489,
+    "stroke": 0.535,
+    "hydration": 0.42
+  },
+  "confidence": {
+    "anemia": 0.001,
+    "jaundice": 0.003,
+    "copd": 0.006,
+    "heart_failure": 0.0,
+    "stroke": 0.004,
+    "hydration": 0.018
+  },
+  "attention": {
+    "face": 0.386,
+    "pallor": 0.337,
+    "eye": 0.277
+  },
+  "high_risk_conditions": [
+    {
+      "condition": "stroke",
+      "risk_score": 0.535,
+      "confidence": 0.004,
+      "recommendation": "Urgent medical attention required. Call emergency services."
+    },
+    {
+      "condition": "jaundice",
+      "risk_score": 0.529,
+      "confidence": 0.003,
+      "recommendation": "Liver function tests recommended. Seek medical evaluation."
+    },
+    {
+      "condition": "anemia",
+      "risk_score": 0.52,
+      "confidence": 0.001,
+      "recommendation": "Consider complete blood count (CBC) test. Consult a physician."
+    }
+  ],
+  "quality_checks": {
+    "face": {
+      "acceptable": true,
+      "issues": []
+    },
+    "pallor": {
+      "acceptable": false,
+      "issues": [
+        "too_dark"
+      ]
+    },
+    "eye": {
+      "acceptable": true,
+      "issues": []
+    }
+  },
+  "regression_predictions": {
+    "hemoglobin": -0.5625797510147095,
+    "bilirubin": -0.16470250487327576
+  },
+  "explanations": {
+    "text": [
+      "ANEMIA (Risk: 52.0%): Facial pallor detected (attention: 0.39). ",
+      "JAUNDICE (Risk: 52.9%): Facial yellowing noted (attention: 0.39). ",
+      "STROKE (Risk: 53.5%): Facial asymmetry detected (attention: 0.39). "
+    ],
+    "modality_importance": {
+      "face": 0.38570064306259155,
+      "pallor": 0.33735913038253784,
+      "eye": 0.2769401967525482
+    }
+  },
+  "heatmap_files": {
+    "anemia": {
+      "face": "./sample/heatmaps/anemia_face_20251212_165037.jpg",
+      "pallor": "./sample/heatmaps/anemia_pallor_20251212_165037.jpg",
+      "eye": "./sample/heatmaps/anemia_eye_20251212_165037.jpg"
+    },
+    "jaundice": {
+      "face": "./sample/heatmaps/jaundice_face_20251212_165037.jpg",
+      "pallor": "./sample/heatmaps/jaundice_pallor_20251212_165037.jpg",
+      "eye": "./sample/heatmaps/jaundice_eye_20251212_165037.jpg"
+    },
+    "stroke": {
+      "face": "./sample/heatmaps/stroke_face_20251212_165037.jpg",
+      "pallor": "./sample/heatmaps/stroke_pallor_20251212_165037.jpg",
+      "eye": "./sample/heatmaps/stroke_eye_20251212_165037.jpg"
+    }
+  }
+}

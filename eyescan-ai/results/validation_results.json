@@ -1,0 +1,193 @@
+{
+  "samples": 5,
+  "qc_pass_rate": 0.0,
+  "metrics": [
+    {
+      "condition": "anemia",
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "threshold": 0.1,
+      "true_positives": 0,
+      "false_positives": 0,
+      "true_negatives": 3,
+      "false_negatives": 2
+    },
+    {
+      "condition": "jaundice",
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "threshold": 0.1,
+      "true_positives": 0,
+      "false_positives": 0,
+      "true_negatives": 4,
+      "false_negatives": 1
+    },
+    {
+      "condition": "neurologic",
+      "sensitivity": 0.0,
+      "specificity": 1.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "threshold": 0.1,
+      "true_positives": 0,
+      "false_positives": 0,
+      "true_negatives": 4,
+      "false_negatives": 1
+    }
+  ],
+  "latency": {
+    "mean_latency_ms": 0.012874603271484375,
+    "median_latency_ms": 0.007867813110351562,
+    "p95_latency_ms": 0.03218650817871094,
+    "max_latency_ms": 0.03218650817871094
+  },
+  "predictions": {
+    "001": {
+      "request_id": "JILO-1765527296-39f5715c1",
+      "timestamp": "2025-12-12T13:44:56.792283",
+      "qc": {
+        "face_ok": false,
+        "eye_ok": false,
+        "issues": [
+          "Face image decode failed",
+          "Eye image decode failed"
+        ]
+      },
+      "indices": {
+        "CPI": 0.0,
+        "SYI": 0.0,
+        "pallor_contrast": 0.0,
+        "facial_asymmetry_score": 0.0,
+        "redness_score": 0.0
+      },
+      "predictions": [],
+      "triage": {
+        "level": "Routine",
+        "rationale": "No significant screening indicators detected. Continue routine health monitoring."
+      },
+      "visuals": {
+        "annotated_face_image": null,
+        "saliency_map": null
+      }
+    },
+    "002": {
+      "request_id": "JILO-1765527296-e7f43beb8",
+      "timestamp": "2025-12-12T13:44:56.792304",
+      "qc": {
+        "face_ok": false,
+        "eye_ok": false,
+        "issues": [
+          "Face image decode failed",
+          "Eye image decode failed"
+        ]
+      },
+      "indices": {
+        "CPI": 0.0,
+        "SYI": 0.0,
+        "pallor_contrast": 0.0,
+        "facial_asymmetry_score": 0.0,
+        "redness_score": 0.0
+      },
+      "predictions": [],
+      "triage": {
+        "level": "Routine",
+        "rationale": "No significant screening indicators detected. Continue routine health monitoring."
+      },
+      "visuals": {
+        "annotated_face_image": null,
+        "saliency_map": null
+      }
+    },
+    "003": {
+      "request_id": "JILO-1765527296-a72fefcdd",
+      "timestamp": "2025-12-12T13:44:56.792315",
+      "qc": {
+        "face_ok": false,
+        "eye_ok": false,
+        "issues": [
+          "Face image decode failed",
+          "Eye image decode failed"
+        ]
+      },
+      "indices": {
+        "CPI": 0.0,
+        "SYI": 0.0,
+        "pallor_contrast": 0.0,
+        "facial_asymmetry_score": 0.0,
+        "redness_score": 0.0
+      },
+      "predictions": [],
+      "triage": {
+        "level": "Routine",
+        "rationale": "No significant screening indicators detected. Continue routine health monitoring."
+      },
+      "visuals": {
+        "annotated_face_image": null,
+        "saliency_map": null
+      }
+    },
+    "004": {
+      "request_id": "JILO-1765527296-2464d3797",
+      "timestamp": "2025-12-12T13:44:56.792324",
+      "qc": {
+        "face_ok": false,
+        "eye_ok": false,
+        "issues": [
+          "Face image decode failed",
+          "Eye image decode failed"
+        ]
+      },
+      "indices": {
+        "CPI": 0.0,
+        "SYI": 0.0,
+        "pallor_contrast": 0.0,
+        "facial_asymmetry_score": 0.0,
+        "redness_score": 0.0
+      },
+      "predictions": [],
+      "triage": {
+        "level": "Routine",
+        "rationale": "No significant screening indicators detected. Continue routine health monitoring."
+      },
+      "visuals": {
+        "annotated_face_image": null,
+        "saliency_map": null
+      }
+    },
+    "005": {
+      "request_id": "JILO-1765527296-baec909a8",
+      "timestamp": "2025-12-12T13:44:56.792333",
+      "qc": {
+        "face_ok": false,
+        "eye_ok": false,
+        "issues": [
+          "Face image decode failed",
+          "Eye image decode failed"
+        ]
+      },
+      "indices": {
+        "CPI": 0.0,
+        "SYI": 0.0,
+        "pallor_contrast": 0.0,
+        "facial_asymmetry_score": 0.0,
+        "redness_score": 0.0
+      },
+      "predictions": [],
+      "triage": {
+        "level": "Routine",
+        "rationale": "No significant screening indicators detected. Continue routine health monitoring."
+      },
+      "visuals": {
+        "annotated_face_image": null,
+        "saliency_map": null
+      }
+    }
+  }
+}

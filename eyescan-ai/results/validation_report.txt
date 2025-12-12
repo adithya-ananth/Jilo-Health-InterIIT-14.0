@@ -1,0 +1,49 @@
+======================================================================
+JILO HEALTH VISUAL SCREENING - VALIDATION REPORT
+======================================================================
+
+Total Samples: 5
+QC Pass Rate: 0.0%
+
+CLASSIFICATION METRICS
+----------------------------------------------------------------------
+
+ANEMIA (threshold=0.10):
+  Sensitivity (Recall): 0.0%  (TP: 0, FN: 2)
+  Specificity:          100.0%  (TN: 3, FP: 0)
+  Precision:            0.0%
+  F1 Score:            0.000
+  ✗ Below sensitivity target (≥85%)
+
+JAUNDICE (threshold=0.10):
+  Sensitivity (Recall): 0.0%  (TP: 0, FN: 1)
+  Specificity:          100.0%  (TN: 4, FP: 0)
+  Precision:            0.0%
+  F1 Score:            0.000
+  ✗ Below sensitivity target (≥85%)
+
+NEUROLOGIC (threshold=0.10):
+  Sensitivity (Recall): 0.0%  (TP: 0, FN: 1)
+  Specificity:          100.0%  (TN: 4, FP: 0)
+  Precision:            0.0%
+  F1 Score:            0.000
+  ✗ Below sensitivity target (≥85%)
+
+
+PERFORMANCE METRICS
+----------------------------------------------------------------------
+Mean Latency:   0ms
+Median Latency: 0ms
+P95 Latency:    0ms
+Max Latency:    0ms
+  ✓ Meets latency target (<15s)
+
+======================================================================
+
+Clinical Thresholds Used:
+  - CPI ≥ 0.30: Anemia (mild)
+  - SYI ≥ 0.25: Jaundice (mild)
+  - Asymmetry ≥ 0.15: Neurologic (concern)
+
+See docs/clinical_mapping.md for threshold justifications.
+======================================================================

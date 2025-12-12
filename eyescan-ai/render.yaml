@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: eyescan-backend
+    env: python
+    buildCommand: cd backend && pip install -r requirements.txt
+    startCommand: cd backend && uvicorn app:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: PORT
+        value: 8002
+      - key: PIXTRAL_API_KEY
+        sync: false
+      - key: PIXTRAL_API_URL
+        value: https://api.mistral.ai
+
+  - type: web
+    name: eyescan-frontend
+    env: static
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_BACKEND_URL
+        sync: false
+      - key: VITE_GOOGLE_PLACES_API_KEY
+        value: AIzaSyB88KM29u3T0mx4sfQgRYBaRJOJobZrapU
+      - key: VITE_USE_ADVANCED_INFERENCE
+        value: false
+
